@@ -1,4 +1,4 @@
-
+Lập trình viên mới ra trường, khả năng tiếp thu tốt, rất lắng nghe góp ý và nhận xét
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/quoc.phong.2711) 
 
