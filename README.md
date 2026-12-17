@@ -7,10 +7,10 @@ I’m **Quoc Phong** from Vietnam. I study AI and robotics, with a particular in
 <table>
   <tr>
     <td width="53%" valign="top">
-      <a href="https://phonghoccode2711.github.io/tinytrace-language/"><img width="100%" src="https://raw.githubusercontent.com/PhongHocCode2711/tinytrace-language/main/screenshots/trace.png" alt="TinyTrace shows the loop that sums 1 to 5 and its final result of 15"></a>
+      <a href="https://phonghoccode2711.github.io/tinytrace-language/#loop"><img width="100%" src="https://raw.githubusercontent.com/PhongHocCode2711/tinytrace-language/main/screenshots/trace.png" alt="At the second breakpoint hit, total changes from 1 to 3"></a>
       <h3>TinyTrace</h3>
-      <p>Step through a loop or rewind it. The JavaScript <a href="https://github.com/PhongHocCode2711/tinytrace-language/blob/main/docs/engine.js">interpreter</a> saves each variable change.</p>
-      <a href="https://phonghoccode2711.github.io/tinytrace-language/"><strong>Demo</strong></a> · <a href="https://github.com/PhongHocCode2711/tinytrace-language">Code</a>
+      <p>Jump between loop iterations and see <code>total</code> change from 1 to 3. A JavaScript <a href="https://github.com/PhongHocCode2711/tinytrace-language/blob/main/docs/engine.js">interpreter</a> records each step.</p>
+      <a href="https://phonghoccode2711.github.io/tinytrace-language/#loop"><strong>Try a breakpoint</strong></a> · <a href="https://github.com/PhongHocCode2711/tinytrace-language">Code</a>
     </td>
     <td width="47%" valign="top">
       <a href="https://phonghoccode2711.github.io/song-music-player/"><img width="100%" src="https://raw.githubusercontent.com/PhongHocCode2711/song-music-player/main/preview.webp" alt="Sóng music library and the sunset cover of Chiều bên biển"></a>
@@ -23,8 +23,8 @@ I’m **Quoc Phong** from Vietnam. I study AI and robotics, with a particular in
     <td width="53%" valign="top">
       <a href="https://phonghoccode2711.github.io/split-ledger/"><img width="100%" src="https://raw.githubusercontent.com/PhongHocCode2711/split-ledger/main/screenshots/ledger.png" alt="SplitLedger suggests payments for four friends after a trip to Da Lat"></a>
       <h3>SplitLedger</h3>
-      <p>Split 120,001 ₫ three ways. The <a href="https://github.com/PhongHocCode2711/split-ledger/blob/main/docs/ledger.js">algorithm</a> assigns the extra đồng and shows who owes whom.</p>
-      <a href="https://phonghoccode2711.github.io/split-ledger/"><strong>Demo</strong></a> · <a href="https://github.com/PhongHocCode2711/split-ledger">Code</a>
+      <p>Find the fewest payments for up to 12 friends. The <a href="https://github.com/PhongHocCode2711/split-ledger/blob/main/docs/ledger.js">algorithm</a> matched exhaustive search in <a href="https://github.com/PhongHocCode2711/split-ledger/blob/main/tests/optimization.test.js">37,171 test cases</a>.</p>
+      <a href="https://phonghoccode2711.github.io/split-ledger/#five-friends"><strong>Compare payment plans</strong></a> · <a href="https://github.com/PhongHocCode2711/split-ledger">Code</a>
     </td>
     <td width="47%" valign="top">
       <a href="https://phonghoccode2711.github.io/nep-ceramics/"><img width="100%" src="https://raw.githubusercontent.com/PhongHocCode2711/nep-ceramics/main/preview.webp" alt="Nếp ceramics storefront with a collection of handcrafted bowls, mugs and vases"></a>
