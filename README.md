@@ -1,22 +1,38 @@
-My name is Quoc Phong. I am a designer in Computer Science, majoring in Artificial Intelligence and Robotics. I am interested in the following topics: Deep Learning in NLP and Computer Vision. Reinforcement Learning.
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/quoc.phong.2711)
+![Quoc Phong · Computer Science](assets/horizon.svg)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=PhongHocCode2711&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=PhongHocCode2711&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=PhongHocCode2711&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I’m **Quoc Phong** from Vietnam. I study AI and robotics, with a particular interest in computer vision, natural language processing and reinforcement learning.
 
-## 🏆 GitHub Achievements
+## Selected projects
 
-[View my GitHub achievements](https://github.com/PhongHocCode2711?tab=achievements)
+<table>
+  <tr>
+    <td width="53%" valign="top">
+      <a href="https://phonghoccode2711.github.io/tinytrace-language/"><img width="100%" src="https://raw.githubusercontent.com/PhongHocCode2711/tinytrace-language/main/screenshots/trace.png" alt="TinyTrace shows the loop that sums 1 to 5 and its final result of 15"></a>
+      <h3>TinyTrace</h3>
+      <p>Step through a loop, then rewind it. The JavaScript interpreter records each change to the variables.</p>
+      <a href="https://phonghoccode2711.github.io/tinytrace-language/"><strong>Demo ↗</strong></a> · <a href="https://github.com/PhongHocCode2711/tinytrace-language">Code</a> · <a href="https://github.com/PhongHocCode2711/tinytrace-language/blob/main/docs/engine.js">Interpreter</a>
+    </td>
+    <td width="47%" valign="top">
+      <a href="https://phonghoccode2711.github.io/song-music-player/"><img width="100%" src="https://raw.githubusercontent.com/PhongHocCode2711/song-music-player/main/preview.webp" alt="Sóng music library and the sunset cover of Chiều bên biển"></a>
+      <h3>Sóng</h3>
+      <p>Play six tracks made with Python or import your own. The player saves local files in IndexedDB.</p>
+      <a href="https://phonghoccode2711.github.io/song-music-player/"><strong>Listen ↗</strong></a> · <a href="https://github.com/PhongHocCode2711/song-music-player">Code</a> · <a href="https://github.com/PhongHocCode2711/song-music-player/blob/main/tools/compose.py">Python</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="53%" valign="top">
+      <a href="https://phonghoccode2711.github.io/split-ledger/"><img width="100%" src="https://raw.githubusercontent.com/PhongHocCode2711/split-ledger/main/screenshots/ledger.png" alt="SplitLedger suggests payments for four friends after a trip to Da Lat"></a>
+      <h3>SplitLedger</h3>
+      <p>Split 120,001 ₫ three ways. The app assigns the extra đồng to one person and calculates who owes whom.</p>
+      <a href="https://phonghoccode2711.github.io/split-ledger/"><strong>Demo ↗</strong></a> · <a href="https://github.com/PhongHocCode2711/split-ledger">Code</a> · <a href="https://github.com/PhongHocCode2711/split-ledger/blob/main/docs/ledger.js">Settlements</a>
+    </td>
+    <td width="47%" valign="top">
+      <a href="https://phonghoccode2711.github.io/nep-ceramics/"><img width="100%" src="https://raw.githubusercontent.com/PhongHocCode2711/nep-ceramics/main/preview.webp" alt="Nếp ceramics storefront with a collection of handcrafted bowls, mugs and vases"></a>
+      <h3>Nếp</h3>
+      <p>Type <code>dia song</code> to find Đĩa Sóng. Add it to your cart and watch it appear in a second tab.</p>
+      <a href="https://phonghoccode2711.github.io/nep-ceramics/"><strong>Browse ↗</strong></a> · <a href="https://github.com/PhongHocCode2711/nep-ceramics">Code</a> · <a href="https://github.com/PhongHocCode2711/nep-ceramics/blob/main/catalog.js">Search</a>
+    </td>
+  </tr>
+</table>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://komarev.com/ghpvc/?username=PhongHocCode2711&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[Facebook](https://www.facebook.com/quoc.phong.2711) · [GitHub achievements](https://github.com/PhongHocCode2711?tab=achievements)
